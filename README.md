@@ -4,7 +4,7 @@
 
 ## Olá, eu sou o Hugo 👋
 
-Estudante de **Engenharia de Software** na UniAlfa (Goiânia) e fundador da **Vertex Solutions**.
+Estudante de **Engenharia de Software** na UniAlfa (Goiânia).
 Gosto de transformar problemas reais em sistemas que funcionam: **APIs em Python**, **agentes de IA** e **automações**.
 
 Estou em busca de um **estágio ou vaga júnior em desenvolvimento backend com Python** (presencial, híbrido ou remoto).
