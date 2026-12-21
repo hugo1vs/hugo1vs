@@ -4,19 +4,19 @@
 
 ## Olá, eu sou o Hugo 👋
 
+Sou iniciante na área de desenvolvimento.
 Estudante de **Engenharia de Software** na UniAlfa (Goiânia).
 Gosto de transformar problemas reais em sistemas que funcionam: **APIs em Python**, **agentes de IA** e **automações**.
-
-Estou em busca de um **estágio ou vaga júnior em desenvolvimento backend com Python** (presencial, híbrido ou remoto).
 
 ---
 
 ## 🔭 No que estou focado agora
 
 - Construir APIs REST com **FastAPI**
-- Criar **agentes de IA** com LangChain, LangGraph e CrewAI
+- Criar **agentes de IA** com LangChain e LangGraph
+- Orquestrar **sistemas multiagente** com CrewAI
 - Automatizar fluxos com **n8n** e conectar tudo via webhooks e APIs
-- Evoluir meu inglês um pouco todo dia
+- Adquirir mais conhecimentos que me ajudem a solucionar problemas reais
 
 ## 🛠️ Stack
 
