@@ -56,7 +56,7 @@ Gosto de transformar problemas reais em sistemas que funcionam: **APIs em Python
 Plataforma para acompanhar **secas e enchentes** (e a influência do El Niño) usando dados de radar do satélite **NISAR**, com o Vale do Taquari (RS) como cidade-piloto.
 **Meu papel:** defini a arquitetura (Next.js → servidor → FastAPI), liderei o backend (cenas NISAR, índice ONI da NOAA, cálculo de área alagada e cidades afetadas, modo offline para a demo) e a integração com o front.
 `Python` `FastAPI` `Next.js` `NASA NISAR`
-[Ver repositório](ADICIONAR-LINK-DO-REPO)
+[Ver repositório](https://github.com/A-T-L-A-S-XIII/NASA-Space-Apps-Challenge.git)
 
 ### 💪 Life_fit
 Site de fitness e bem-estar com **coach de IA** (chat) e backend em Node.js, publicado na Vercel. Projeto acadêmico em grupo.
