@@ -53,23 +53,13 @@ Plataforma para acompanhar **secas e enchentes** (e a influência do El Niño) u
 `Python` `FastAPI` `Next.js` `NASA NISAR`
 [Ver repositório](ADICIONAR-LINK-DO-REPO)
 
-### 🎟️ Ingresso Fácil
-MVP web responsivo de **venda e validação de ingressos com QR Code**, pensado para o público e também para organizadores e promoters. Trabalho em grupo de Interação Homem-Máquina.
-`ADICIONAR-STACK`
-[Ver repositório](ADICIONAR-LINK-DO-REPO)
-
 ### 💪 Life_fit
 Site de fitness e bem-estar com **coach de IA** (chat) e backend em Node.js, publicado na Vercel. Projeto acadêmico em grupo.
 `Node.js` `Groq API` `Vercel`
 [Ver repositório](https://github.com/baysory/Life_fit)
 
-### 🧮 Algoritmos-prontos
-Minha coleção de algoritmos em Python para reaproveitar em projetos futuros.
-[Ver repositório](https://github.com/hugo1vs/Algoritmos-prontos)
-
 ## 🎓 Formação e cursos
 
-- Engenharia de Software - UniAlfa (2026 em diante)
 - **Agentes de Inteligência Artificial** - AKCIT Camp 2026 (40h)
 - **Analista de Redes em Computadores** - OSI/TCP-IP, Linux/Windows Server, Cisco IOS
 
