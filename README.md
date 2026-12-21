@@ -34,8 +34,11 @@ Gosto de transformar problemas reais em sistemas que funcionam: **APIs em Python
 **IA e automação**
 
 ![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=22d3ee)
-![n8n](https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=8b5cf6)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=22d3ee)
+![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langgraph&logoColor=8b5cf6)
+![CrewAI](https://img.shields.io/badge/CrewAI-0d1117?style=for-the-badge&logo=crewai&logoColor=22d3ee)
+![Langflow](https://img.shields.io/badge/Langflow-0d1117?style=for-the-badge&logo=langflow&logoColor=8b5cf6)
+![n8n](https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=22d3ee)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=8b5cf6)
 
 **Front-end (o suficiente para entregar o produto de ponta a ponta)**
 
