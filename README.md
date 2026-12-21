@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Hugo Torres - Backend Python, IA e Automação" width="100%" />
+  <img src="assets/banner.png" alt="Hugo Torres - Backend Engineer | Python, FastAPI, APIs REST e LLMs" width="100%" />
 </div>
 
 ## Olá, eu sou o Hugo 👋
@@ -77,8 +77,3 @@ Minha coleção de algoritmos em Python para reaproveitar em projetos futuros.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=22d3ee)](https://linkedin.com/in/hugo-torres-49096b291)
 [![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=8b5cf6)](mailto:hugotsmendes@gmail.com)
-
-<!--
-  Para ativar: crie um repositório PÚBLICO chamado exatamente "hugo1vs" (mesmo nome do usuário),
-  marque "Add a README file" e cole este conteúdo. Suba também a pasta assets/ com o banner.svg.
--->
