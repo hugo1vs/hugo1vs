@@ -38,7 +38,6 @@ Gosto de transformar problemas reais em sistemas que funcionam: **APIs em Python
 ![CrewAI](https://img.shields.io/badge/CrewAI-0d1117?style=for-the-badge&logo=crewai&logoColor=22d3ee)
 ![Langflow](https://img.shields.io/badge/Langflow-0d1117?style=for-the-badge&logo=langflow&logoColor=8b5cf6)
 ![n8n](https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=22d3ee)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=8b5cf6)
 
 **Front-end (o suficiente para entregar o produto de ponta a ponta)**
 
@@ -52,6 +51,7 @@ Gosto de transformar problemas reais em sistemas que funcionam: **APIs em Python
 ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=22d3ee)
 ![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff)
 ![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=8b5cf6)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=22d3ee)
 
 ## 🚀 Projetos em destaque
 
